@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "113470922758215241",
+    "startTime": "2025-07-10T00:00:00Z",
+    "tournament": {
+      "id": "98767991325878492",
+      "name": "MSI",
+      "slug": "msi",
+      "image": "http://static.lolesports.com/leagues/1592594634248_MSIDarkBG.png",
+      "region": "INTERNATIONAL"
+    },
+    "teams": [
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113470922758215259",
+    "startTime": "2025-07-11T00:00:00Z",
+    "tournament": {
+      "id": "98767991325878492",
+      "name": "MSI",
+      "slug": "msi",
+      "image": "http://static.lolesports.com/leagues/1592594634248_MSIDarkBG.png",
+      "region": "INTERNATIONAL"
+    },
+    "teams": [
+      {
+        "id": "AL",
+        "name": "Anyone's Legend",
+        "image": "http://static.lolesports.com/teams/1641199582689_.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BLG",
+        "name": "BILIBILI GAMING DREAMSMART",
+        "image": "http://static.lolesports.com/teams/1682322954525_Bilibili_Gaming_logo_20211.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113470922758215265",
+    "startTime": "2025-07-12T00:00:00Z",
+    "tournament": {
+      "id": "98767991325878492",
+      "name": "MSI",
+      "slug": "msi",
+      "image": "http://static.lolesports.com/leagues/1592594634248_MSIDarkBG.png",
+      "region": "INTERNATIONAL"
+    },
+    "teams": [
+      {
+        "id": "TBD",
+        "name": "TBD",
+        "image": "https://static.lolesports.com/teams/team-tbd.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "TBD",
+        "name": "TBD",
+        "image": "https://static.lolesports.com/teams/team-tbd.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113470922758215271",
+    "startTime": "2025-07-13T00:00:00Z",
+    "tournament": {
+      "id": "98767991325878492",
+      "name": "MSI",
+      "slug": "msi",
+      "image": "http://static.lolesports.com/leagues/1592594634248_MSIDarkBG.png",
+      "region": "INTERNATIONAL"
+    },
+    "teams": [
+      {
+        "id": "TBD",
+        "name": "TBD",
+        "image": "https://static.lolesports.com/teams/team-tbd.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "TBD",
+        "name": "TBD",
+        "image": "https://static.lolesports.com/teams/team-tbd.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535370",
+    "startTime": "2025-07-23T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535246",
+    "startTime": "2025-07-23T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535390",
+    "startTime": "2025-07-24T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      },
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535282",
+    "startTime": "2025-07-24T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535250",
+    "startTime": "2025-07-25T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535394",
+    "startTime": "2025-07-25T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535366",
+    "startTime": "2025-07-26T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535270",
+    "startTime": "2025-07-26T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535402",
+    "startTime": "2025-07-27T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      },
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535274",
+    "startTime": "2025-07-27T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535374",
+    "startTime": "2025-07-30T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535278",
+    "startTime": "2025-07-30T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535382",
+    "startTime": "2025-07-31T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535266",
+    "startTime": "2025-07-31T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535258",
+    "startTime": "2025-08-01T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535378",
+    "startTime": "2025-08-01T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535262",
+    "startTime": "2025-08-02T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535386",
+    "startTime": "2025-08-02T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535398",
+    "startTime": "2025-08-03T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      },
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535254",
+    "startTime": "2025-08-03T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535306",
+    "startTime": "2025-08-06T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535422",
+    "startTime": "2025-08-06T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535442",
+    "startTime": "2025-08-07T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535290",
+    "startTime": "2025-08-07T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535406",
+    "startTime": "2025-08-08T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535310",
+    "startTime": "2025-08-08T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535434",
+    "startTime": "2025-08-09T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535314",
+    "startTime": "2025-08-09T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535298",
+    "startTime": "2025-08-10T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535418",
+    "startTime": "2025-08-10T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      },
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535318",
+    "startTime": "2025-08-13T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535430",
+    "startTime": "2025-08-13T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535294",
+    "startTime": "2025-08-14T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535414",
+    "startTime": "2025-08-14T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535438",
+    "startTime": "2025-08-15T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DNF",
+        "name": "DN FREECS",
+        "image": "http://static.lolesports.com/teams/1735904500256_DN_Freecslogo_profile.webp",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535302",
+    "startTime": "2025-08-15T10:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "T1",
+        "name": "T1",
+        "image": "http://static.lolesports.com/teams/1726801573959_539px-T1_2019_full_allmode.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535322",
+    "startTime": "2025-08-16T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "NS",
+        "name": "NONGSHIM RED FORCE",
+        "image": "http://static.lolesports.com/teams/NSFullonDark.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "KT",
+        "name": "kt Rolster",
+        "image": "http://static.lolesports.com/teams/kt_darkbackground.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535426",
+    "startTime": "2025-08-16T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "DRX",
+        "name": "DRX",
+        "image": "http://static.lolesports.com/teams/1672910733664_01.Basic_W.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "BFX",
+        "name": "BNK FEARX",
+        "image": "http://static.lolesports.com/teams/1734691810721_BFXfullcolorfordarkbg.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535286",
+    "startTime": "2025-08-17T06:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "HLE",
+        "name": "Hanwha Life Esports",
+        "image": "http://static.lolesports.com/teams/1631819564399_hle-2021-worlds.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "GEN",
+        "name": "Gen.G Esports",
+        "image": "http://static.lolesports.com/teams/1655210113163_GenG_logo_200407-05.png",
+        "region": "Unknown"
+      }
+    ]
+  },
+  {
+    "id": "113503500599535410",
+    "startTime": "2025-08-17T08:00:00Z",
+    "tournament": {
+      "id": "98767991310872058",
+      "name": "LCK",
+      "slug": "lck",
+      "image": "http://static.lolesports.com/leagues/lck-color-on-black.png",
+      "region": "KOREA"
+    },
+    "teams": [
+      {
+        "id": "BRO",
+        "name": "OKSavingsBank BRION",
+        "image": "http://static.lolesports.com/teams/1716454325887_Nowyprojekt.png",
+        "region": "Unknown"
+      },
+      {
+        "id": "DK",
+        "name": "Dplus KIA",
+        "image": "http://static.lolesports.com/teams/1673260049703_DPlusKIALOGO11.png",
+        "region": "Unknown"
+      }
+    ]
+  }
+]

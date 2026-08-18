@@ -1,0 +1,180 @@
+const axios = require('axios');
+const sqlite3 = require('sqlite3').verbose();
+
+const API_HOST = "league-of-legends-esports1.p.rapidapi.com";
+const API_KEY = "02fc5126famsh6c1f17236a743b3p1de8b6jsn35f3a3bf92c1";
+
+const db = new sqlite3.Database('esport_lol.sqlite');
+
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+function createTables() {
+  db.serialize(() => {
+    db.run(`
+      CREATE TABLE IF NOT EXISTS teams (
+        id TEXT PRIMARY KEY,
+        name TEXT,
+        image_url TEXT,
+        region TEXT
+      )
+    `);
+
+    db.run(`
+      CREATE TABLE IF NOT EXISTS matchs (
+        id TEXT PRIMARY KEY,
+        team1_id TEXT,
+        team2_id TEXT,
+        start_time TEXT,
+        tournament_id TEXT,
+        FOREIGN KEY(team1_id) REFERENCES teams(id),
+        FOREIGN KEY(team2_id) REFERENCES teams(id)
+      )
+    `);
+
+    db.run(`
+      CREATE TABLE IF NOT EXISTS tournaments (
+        id TEXT PRIMARY KEY,
+        name TEXT,
+        slug TEXT,
+        image_url TEXT,
+        region TEXT
+      )
+    `);
+  });
+}
+
+async function fetchLeagues() {
+  try {
+    const res = await axios.get(`https://${API_HOST}/leagues`, {
+      headers: {
+        "X-RapidAPI-Host": API_HOST,
+        "X-RapidAPI-Key": API_KEY
+      }
+    });
+    return res.data?.leagues || [];
+  } catch (err) {
+    console.error("❌ Erreur fetchLeagues :", err.response?.data || err.message);
+    return [];
+  }
+}
+
+async function fetchSchedule(leagueId, retries = 3) {
+  try {
+    const res = await axios.get(`https://${API_HOST}/schedule`, {
+      headers: {
+        "X-RapidAPI-Host": API_HOST,
+        "X-RapidAPI-Key": API_KEY
+      },
+      params: { leagueId }
+    });
+    return Array.isArray(res.data) ? res.data : res.data?.schedule?.events || [];
+  } catch (e) {
+    if (e.response?.status === 429 && retries > 0) {
+      console.warn(`⚠ 429 Too Many Requests pour leagueId=${leagueId}, retry dans 5s...`);
+      await sleep(5000);
+      return fetchSchedule(leagueId, retries - 1);
+    }
+    console.error(`❌ Erreur fetch schedule leagueId=${leagueId}:`, e.message);
+    return [];
+  }
+}
+
+async function insertData() {
+  createTables();
+
+  const insertTeam = db.prepare(`
+    INSERT OR REPLACE INTO teams (id, name, image_url, region)
+    VALUES (?, ?, ?, ?)
+  `);
+
+  const insertMatch = db.prepare(`
+    INSERT OR REPLACE INTO matchs (id, team1_id, team2_id, start_time, tournament_id)
+    VALUES (?, ?, ?, ?, ?)
+  `);
+
+  const insertTournament = db.prepare(`
+    INSERT OR REPLACE INTO tournaments (id, name, slug, image_url, region)
+    VALUES (?, ?, ?, ?, ?)
+  `);
+
+  const leagues = await fetchLeagues();
+  console.log(`📌 ${leagues.length} ligues trouvées via l’API.`);
+
+  // Insertion des ligues
+  for (const league of leagues) {
+    insertTournament.run(
+      league.leagueId,
+      league.name,
+      league.slug,
+      league.image || null,
+      league.region || "Unknown"
+    );
+  }
+
+  let totalMatches = 0;
+
+  // Récupération des matchs
+  for (const league of leagues) {
+    console.log(`🔄 Récupération des matchs pour ${league.name} (${league.leagueId})...`);
+    const events = await fetchSchedule(league.leagueId);
+    console.log(`🎯 ${events.length} événements récupérés.`);
+
+    for (const m of events) {
+      if (
+        m.state !== 'unstarted' ||
+        !m.match ||
+        !m.match.teams ||
+        m.match.teams.length < 2 ||
+        !m.league
+      ) {
+        continue;
+      }
+
+      const team1 = m.match.teams[0];
+      const team2 = m.match.teams[1];
+      const startTime = m.startTime;
+      const tournamentId = m.league.slug;
+      const region = m.league.region || "Unknown";
+
+      // Insertion des équipes
+      insertTeam.run(
+        team1.code || team1.name,
+        team1.name,
+        team1.image || null,
+        region
+      );
+
+      insertTeam.run(
+        team2.code || team2.name,
+        team2.name,
+        team2.image || null,
+        region
+      );
+
+      // Insertion du match
+      insertMatch.run(
+        m.match.id,
+        team1.code || team1.name,
+        team2.code || team2.name,
+        startTime,
+        tournamentId
+      );
+
+      totalMatches++;
+    }
+
+    // Pause entre les ligues pour éviter le 429
+    await sleep(1000);
+  }
+
+  insertTeam.finalize();
+  insertMatch.finalize();
+  insertTournament.finalize();
+
+  console.log(`✔ ${totalMatches} matchs insérés ou mis à jour dans la base SQLite.`);
+  db.close();
+}
+
+insertData();
