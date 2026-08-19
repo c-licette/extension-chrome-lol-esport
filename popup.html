@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matchs LoL Esports</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <img src="icons/lol48.png" alt="LoL" />
+    <h1>LoL Esports</h1>
+  </header>
+  <div class="select-container">
+    <label for="league-select">Ligue :</label>
+    <div class="change-list"></div>
+    <select id="league-select">
+      <option value="lec">LEC</option>
+      <option value="msi">MSI</option>
+      <option value="lcs">LCS</option>
+      <option value="lck">LCK</option>
+      <option value="lpl">LPL</option>
+      <option value="lcp">LCP</option>
+      <option value="emea_masters">EMEA</option>
+      <option value="lta_n">LTA NORTH</option>
+      <option value="lta_s">LTA SOUTH</option>
+      <option value="lta_cross">LTA CROSS</option>
+      <option value="worlds">Worlds</option>
+    </select>
+  </div>
+  <main>
+    <div id="competition-header"></div>
+    <div id="match-container">
+      <p>Chargement des matchs...</p>
+    </div>
+  </main>
+  <footer>
+    <a href="https://lolesports.com" target="_blank">Voir sur LoLEsports.com</a>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "LoL Esport Extension",
+  "description": "Affiche les prochains matchs de League of Legends Esport",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/lol16.png",
+      "48": "icons/lol48.png",
+      "128": "icons/lol128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["matchs.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
+
