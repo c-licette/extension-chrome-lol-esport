@@ -2,7 +2,7 @@ const sqlite3 = require('sqlite3').verbose();
 const fs = require('fs');
 
 const db = new sqlite3.Database('esport_lol.sqlite');
-const exportPath = 'C:/Users/clara/OneDrive/Documents/Ynov/lol-esport-extension/matchs.json';
+const exportPath = './matchs.json';
 
 const query = `
   SELECT 

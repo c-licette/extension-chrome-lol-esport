@@ -20,7 +20,40 @@ const LEAGUES_TO_FETCH = [
 ];
 
 const db = new sqlite3.Database('esport_lol.sqlite');
-w
+function createTables() {
+  db.serialize(() => {
+    db.run(`
+      CREATE TABLE IF NOT EXISTS teams (
+        id TEXT PRIMARY KEY,
+        name TEXT,
+        image_url TEXT,
+        region TEXT
+      )
+    `);
+
+    db.run(`
+      CREATE TABLE IF NOT EXISTS matchs (
+        id TEXT PRIMARY KEY,
+        team1_id TEXT,
+        team2_id TEXT,
+        start_time TEXT,
+        tournament_id TEXT,
+        FOREIGN KEY(team1_id) REFERENCES teams(id),
+        FOREIGN KEY(team2_id) REFERENCES teams(id)
+      )
+    `);
+
+    db.run(`
+      CREATE TABLE IF NOT EXISTS tournaments (
+        id TEXT PRIMARY KEY,
+        name TEXT,
+        slug TEXT,
+        image_url TEXT,
+        region TEXT
+      )
+    `);
+  });
+};
 async function fetchSchedule(leagueId) {
   try {
     const res = await axios.get(`https://${API_HOST}/schedule`, {
